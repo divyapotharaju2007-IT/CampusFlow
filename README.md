@@ -110,6 +110,58 @@ MongoDB
 
 mongodb://127.0.0.1:27017
 
+## Screenshots
+
+Login Page
+
+![alt text](screenshots/login.png)
+
+Student Dashboard
+
+![alt text](screenshots/student-dashboard.png)
+
+Events Page
+![alt text](screenshots/events.png)
+
+
+Admin Dashboard
+
+![alt text](screenshots/admin-dashboard.png)
+
+Manage Events
+
+![alt text](screenshots/manage-events.png)
+
+Manage Students
+
+![alt text](screenshots/manage-students.png)
+
+## Future Enhancements
+
+Email and SMS notifications.
+
+Online event ticket generation.
+
+Advanced analytics and reporting.
+
+Improved mobile responsiveness.
+
+Real-time campus updates.
+
+Team Members
+
+## Team Members
+
+- **Divya Potharaju** – Frontend Development & Project Integration
+- **Hasini Kola** – Backend Development & API Integration
+- **Durganti Kirthana** – UI/UX Design & Frontend Support
+- **K.Hasini** – Testing, Documentation & Database Support
+
+**Institution:** Institute of Aeronautical Engineering (IARE)  
+**Department:** Information Technology  
+**Competition:** Dev Duel
+
+
 ## Project Purpose
 To provide a centralized platform for managing campus activities and improving communication between students and administrators.
 
