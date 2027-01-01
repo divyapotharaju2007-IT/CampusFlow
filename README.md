@@ -148,7 +148,9 @@ Improved mobile responsiveness.
 
 Real-time campus updates.
 
-Team Members
+**Team Details**
+
+**Team Name:** [Your Team Name]
 
 ## Team Members
 
