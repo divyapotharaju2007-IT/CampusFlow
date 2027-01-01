@@ -148,11 +148,11 @@ Improved mobile responsiveness.
 
 Real-time campus updates.
 
-**Team Details**
+## Team Details
 
 **Team Name:** [Your Team Name]
 
-## Team Members
+**Team Members:**
 
 - **Divya Potharaju** – Frontend Development & Project Integration
 - **Hasini Kola** – Backend Development & API Integration
